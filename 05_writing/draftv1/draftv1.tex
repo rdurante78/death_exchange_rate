@@ -1,0 +1,131 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}         % For proper font encoding
+\usepackage{lmodern}             % Load Latin Modern Roman fonts
+\usepackage[utf8]{inputenc}      % Support UTF-8 input
+\usepackage{amsmath}             % For advanced math typesetting
+\usepackage{amssymb}             % Additional math symbols
+\usepackage{graphicx}            % For including graphics
+\usepackage{geometry}            % Adjust margins and geometry
+\usepackage{caption}             % Customize captions
+\usepackage{subcaption}          % Subfigure captions
+\usepackage{enumitem}            % Better control over lists
+\usepackage{booktabs}            % Professional table formatting
+\usepackage{lscape}              % Landscape pages
+\usepackage{multirow}            % Multi-row table cells
+\usepackage{adjustbox}           % Adjust boxes and table content
+\usepackage{float}               % Control figure/table placement
+\usepackage{eurosym}             % Euro symbol
+\usepackage[hidelinks]{hyperref} % Hyperlinks without colored boxes
+\usepackage{tocloft}             % Customize table of contents
+\usepackage{lipsum}              % Dummy text for testing
+
+% Set Latin Modern Roman explicitly
+\renewcommand{\rmdefault}{lmr}  % Ensure default Roman font is Latin Modern
+\renewcommand{\sfdefault}{lmss} % Ensure default sans-serif font is Latin Modern
+\renewcommand{\ttdefault}{lmtt} % Ensure default monospaced font is Latin Modern
+
+
+\renewcommand{\cftdot}{} 
+\renewcommand{\cftdotsep}{\cftnodots}
+
+\newcommand{\limfunK}[2]{{\lim\limits_{K\to#2}#1}}
+\newcommand{\limfunL}[2]{{\lim\limits_{L\to#2}#1}}
+\usepackage{graphicx}
+\newcommand{\Lagr}{\mathcal{L}}
+\newcommand{\limfunt}[2]{{\lim\limits_{t\to#2}#1}}
+\newcommand\fnote[1]{\captionsetup{font=scriptsize}\caption*{#1}}
+
+\usepackage{natbib}
+
+\geometry{a4paper, margin=2 cm}
+\linespread{1}
+\newcommand*{\outputpath}{../../04_output}
+
+\title{\textsc{Title\\ still title}}
+
+
+\author{\textsc{aaa} \and \textsc{bbb}}
+\date{\today}
+
+\begin{document}
+
+
+\maketitle
+\begin{center}
+{\it Internal notes}
+\end{center}
+
+
+%\newpage
+
+\addtocounter{page}{0}%
+\setcounter{secnumdepth}{3}
+
+\section{Related literature}
+
+
+
+\paragraph{Culture}
+
+\citep{casson1993cultural}
+
+\citep{guiso2006does}
+
+\paragraph{Team spirit}
+
+\paragraph{Patriotism}
+
+
+\section{Data}
+\label{data}
+
+
+
+\subsection{Ideas}
+
+
+\section{Summary statistics}
+\label{sumstats}
+
+
+\section{section A}
+\label{section_a}
+
+
+%\input{\outputpath/figures/figures_code/figurename}
+
+
+%\input{\outputpath/tables/tablename}
+
+
+
+
+\newpage
+
+
+\bibliographystyle{chicago}
+\bibliography{../bibliography.bib}
+
+\setcounter{secnumdepth}{3}
+
+\newpage
+\appendix
+
+\numberwithin{figure}{section} \renewcommand\thefigure{\Alph{section}.%
+\arabic{figure}} \setcounter{figure}{0} \setcounter{section}{0}
+
+\numberwithin{table}{section} \renewcommand\thetable{\Alph{section}.%
+\arabic{table}} \setcounter{table}{0} \setcounter{section}{0}
+%\section*{Appendix}
+\section{Appendix: }
+
+
+\section{Appendix: }
+
+
+
+
+
+ 
+\end{document}

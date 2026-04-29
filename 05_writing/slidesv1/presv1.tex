@@ -1,0 +1,296 @@
+\documentclass[notes,11pt, aspectratio=169]{beamer}
+
+\usepackage{pgfpages}
+\setbeameroption{hide notes} 
+\setbeamertemplate{footline}[frame number]
+\usepackage{helvet} % set font
+\usepackage[default]{lato} %set font
+\usepackage{array}
+\usepackage{natbib}
+\usepackage{tcolorbox}
+\usepackage{subfigure}
+\usepackage{booktabs}
+
+% Define custom colors
+\definecolor{blue}{RGB}{0,0,128}
+\definecolor{MyBackground}{RGB}{255,255,255}
+
+
+\usepackage{tikz}
+\usepackage{verbatim}
+\setbeamertemplate{note page}{\pagecolor{yellow!5}\insertnote}
+\usetikzlibrary{positioning}
+\usetikzlibrary{decorations}
+\usetikzlibrary{calc}
+\usetikzlibrary{arrows}
+\usetikzlibrary{decorations.markings}
+\usetikzlibrary{shapes.misc}
+\usetikzlibrary{matrix,shapes,arrows,fit,tikzmark}
+\usepackage[beamer,customcolors]{hf-tikz}
+\usepackage{amsmath}
+\usepackage{mathpazo}
+\usepackage{lipsum}
+\usepackage{multimedia}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{dcolumn}
+\usepackage{bbm}
+\usepackage{natbib}
+\usepackage{multirow}
+\usepackage{adjustbox}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{eurosym}
+\usepackage{hyperref}
+
+
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+
+\usepackage{appendixnumberbeamer}
+\setbeamertemplate{caption}{\raggedright\insertcaption\par}
+\newcommand{\beginbackup}{
+   \newcounter{framenumbervorappendix}
+   \setcounter{framenumbervorappendix}{\value{framenumber}}
+   \setbeamertemplate{footline}
+   {
+     \leavevmode%
+     \hline
+     box{%
+       \begin{beamercolorbox}[wd=\paperwidth,ht=2.25ex,dp=1ex,right]{footlinecolor}%
+%         \insertframenumber  \hspace*{2ex} 
+       \end{beamercolorbox}}%
+     \vskip0pt%
+   }
+ }
+\newcommand{\backupend}{
+   \addtocounter{framenumbervorappendix}{-\value{framenumber}}
+   \addtocounter{framenumber}{\value{framenumbervorappendix}} 
+}
+
+\newcommand*{\outputpath}{output}
+
+
+
+% These are my colors 
+\definecolor{blue}{RGB}{0,0,128}
+
+\setbeamercolor{frametitle}{fg=blue}
+\setbeamercolor{title}{fg=blue}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{navigation symbols}{} 
+\setbeamertemplate{itemize items}{\textendash} % 
+\setbeamertemplate{itemize subitem}{\textendash}      % en-dash for subitems
+
+\setbeamercolor{itemize item}{fg=blue}
+\setbeamercolor{itemize subitem}{fg=blue}
+\setbeamercolor{enumerate item}{fg=blue}
+\setbeamercolor{enumerate subitem}{fg=blue}
+\setbeamercolor{button}{bg=MyBackground,fg=blue,}
+
+\setbeamercolor{section in toc}{fg=blue}
+\setbeamercolor{subsection in toc}{fg=blue}
+\setbeamersize{text margin left=1em,text margin right=1em} 
+\setbeamercolor{structure}{fg=blue}        % This sets the base color for structural elements like links
+\setbeamercolor{item projected}{fg=blue}   % Affects projected items (e.g. in TOCs or navigation)
+\setbeamercolor{item}{fg=blue}             % Affects regular items
+\setbeamercolor{alerted text}{fg=blue,bg=blue}  % Alerts are also set to blue
+\setbeamercolor{button}{bg=MyBackground,fg=blue,}
+
+
+\newenvironment{wideitemize}{\itemize\addtolength{\itemsep}{10pt}}{\enditemize}
+
+\renewcommand{\footnotesize}{\tiny}
+
+
+
+\begin{document}
+
+\begin{frame}[noframenumbering]{}
+\begin{center}
+%% TITLE
+
+\Large
+\textcolor{blue}{\textsc{Title \\ still title}}
+
+\vspace{0.7cm}
+%% AUTHORS
+\normalsize
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+    \textsc{Aaa Aaaa}
+\end{center}
+\end{minipage}
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+    \textsc{Bbbbb Bbb}
+\end{center}
+\end{minipage}
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+    \textsc{Alessandro Izzo}
+\end{center}
+\end{minipage} \\
+\vspace{0.15cm}
+
+\small
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+University of aaa
+\end{center}
+\end{minipage}
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+bbb University
+\end{center}
+\end{minipage}
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+National University of Singapore
+\end{center}
+\end{minipage}
+
+\vspace{0.6cm}
+\normalsize
+Naples, June 2025
+
+\end{center}
+\thispagestyle{empty}
+\end{frame}
+
+
+%\begin{frame}[noframenumbering]{Outline}
+%  \tableofcontents
+%  \thispagestyle{empty}
+%\end{frame}
+
+\section{Introduction}
+\begin{frame}[label=Introduction]{Introduction} 
+
+\end{frame}
+
+
+\begin{frame}[label=thispaper]{This paper} 
+
+
+\end{frame}
+
+
+
+
+
+\begin{frame}{Literature}
+
+
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+\section{Data}
+\begin{frame}[label=data]{Data}
+datadata data \hyperlink{tab_sampleselection}{\beamergotobutton{Sample selection}}\hyperlink{tab_sumstats}{\beamergotobutton{Sum stats}}
+
+
+
+\end{frame}
+
+
+
+
+
+\begin{frame}{Extras}
+\hypertarget{extras}{}
+
+\begin{itemize}
+    \item aaaa \begin{itemize}
+        \item aaa  \hyperlink{tab_hetero_gender}{\beamergotobutton{Table}}
+        \item bbb  \hyperlink{tab_hetero_education}{\beamergotobutton{Table}}
+        \item bbb bb  \hyperlink{tab_hetero_managerialjobs}{\beamergotobutton{Table}}
+        \item cccccc  \hyperlink{tab_hetero_maritalstatus}{\beamergotobutton{Table}}
+        \item eeee \hyperlink{tab_hetero_branchstaff}{\beamergotobutton{Table}}
+    \end{itemize}
+    \item fffff \begin{itemize}
+        \item ffff  \hyperlink{tab_resultslinear}{\beamergotobutton{Table}}
+        \item ggggg  \hyperlink{tab_3periods}{\beamergotobutton{Table}}
+        \item hhhhh \hyperlink{fig_binscatter_timetoret}{\beamergotobutton{Binscatter}}
+    \end{itemize}
+    \item iii \hyperlink{fig_binscatter_covars}{\beamergotobutton{Binscatter}}
+\end{itemize}
+
+\end{frame}
+
+
+
+
+\section{Conlclusion}
+\begin{frame}{Conclusions}
+
+
+\end{frame}
+
+
+
+\begin{frame}{New frame \hyperlink{button}{\beamergotobutton{button}}}
+\hypertarget{tab_new}{}
+
+\end{frame}
+
+
+
+
+\appendix
+\section{Appendix}
+\begin{frame}[noframenumbering]
+\centering
+\huge{\textcolor{blue}{Appendix}
+\thispagestyle{empty}}
+\end{frame}
+
+
+\begin{frame}{New frame \hyperlink{button}{\beamergotobutton{button}}}
+\hypertarget{tab_new}{}
+
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+
+
+
+\begin{frame}[allowframebreaks, noframenumbering]{References} 
+   	%\nocite{*}
+    \small
+    \bibliographystyle{chicago}
+\bibliography{../bibliography.bib}
+\thispagestyle{empty}
+\end{frame}
+
+
+
+
+\begin{frame}{New frame \hyperlink{button}{\beamergotobutton{button}}}
+\hypertarget{tab_new}{}
+
+\end{frame}
+
+
+
+
+\end{document}

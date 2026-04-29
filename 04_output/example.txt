@@ -1,0 +1,1 @@
+Use this folder to save any figures or tables produced from scripts from the data_processing as well as the analysis folders. 
